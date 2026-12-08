@@ -1,0 +1,34 @@
+{
+  "icon": "img/icon.png",
+  "name": "iFrame",
+  "description": "Display any web page or web app inside a widget.",
+  "assets": ["img"],
+  "version": "1.0.0",
+  "widgets": [
+    {
+      "category": "utility",
+      "id": "iframe",
+      "icon": "img/icon.png",
+      "name": "iFrame",
+      "description": "Display a web page or web app inside DisplayDuck.",
+      "platform": "all",
+      "minWidth": 200,
+      "minHeight": 200,
+      "permissions": ["network"],
+      "config": {
+        "url": {
+          "label": "URL",
+          "subLabel": "The page to display in the embedded frame.",
+          "type": "string",
+          "defaultValue": "https://www.google.com"
+        },
+        "refreshInterval": {
+          "label": "Refresh interval",
+          "subLabel": "Reload the page periodically. Set to 0 to disable refreshing.",
+          "type": "number",
+          "defaultValue": 0
+        }
+      }
+    }
+  ]
+}
